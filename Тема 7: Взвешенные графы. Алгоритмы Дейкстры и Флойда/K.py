@@ -12,7 +12,7 @@ def solve():
     n = int(data[idx]) # количество станций
     idx += 1
     e = int(data[idx]) # станция назначения
-    idx += 1  # станция назначения (дом)
+    idx += 1  
     m = int(data[idx])# количество рейсов
     idx += 1
 
